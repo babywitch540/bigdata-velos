@@ -1,5 +1,10 @@
 # bigdata-velos
-## Équipe et répartition du travail
+# Projet Big Data : sujet 4, rééquilibrage des vélos en libre-service
+
+## Équipe
+- Aya Charichi : historique, Delta Lake, Airflow, modèle de prévision
+- Houda Bouadiss : Kafka, Spark Streaming, MongoDB, tournées, tableau de bord
+## répartition du travail
 
 | Membre | Jalons | Tâches |
 |---|---|---|
